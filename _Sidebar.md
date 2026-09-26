@@ -7,6 +7,7 @@
 - [Configuration](Configuration)
 - [Build and deploy](Build-and-Deploy)
 - [Local preview](Local-Preview)
+- [Testing](Testing)
 - [Tooling](Tooling)
 
 **Layout and design**

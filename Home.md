@@ -63,6 +63,7 @@ flowchart LR
 - [Configuration](Configuration): constants and environment values
 - [Build and deploy](Build-and-Deploy): the build steps and GitHub Pages
 - [Local preview](Local-Preview): test the real export locally
+- [Testing](Testing): every test suite and the PR checks
 - [Tooling](Tooling): lint, format, OpenSpec, git rules
 
 **Layout and design**
