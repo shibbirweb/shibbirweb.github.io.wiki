@@ -47,6 +47,7 @@ flowchart LR
 | -------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------- |
 | `/`                                    | Hero, about, skills, projects, articles, contact | [Home page](Home-Page)                                   |
 | `/articles`                            | Article list with tags, pages, and search        | [Article listing and search](Article-Listing-and-Search) |
+| `/articles/series`                     | Every multi-part series, filterable by topic     | [Series page](Series-Page)                               |
 | `/articles/<slug>`                     | One article                                      | [Article page](Article-Page)                             |
 | `/resume`                              | Printable resume                                 | [Resume page](Resume-Page)                               |
 | `/now`, `/uses`                        | Now and gear pages                               | [Now and uses pages](Now-and-Uses-Pages)                 |
@@ -80,7 +81,7 @@ flowchart LR
 **Articles**
 
 - [Articles overview](Articles-Overview) · [Article markdown](Article-Markdown) · [Article page](Article-Page)
-- [Article listing and search](Article-Listing-and-Search)
+- [Article listing and search](Article-Listing-and-Search) · [Series page](Series-Page)
 - [Mermaid diagrams](Mermaid-Diagrams) · [Flow diagrams](Flow-Diagrams) · [Reading mode](Reading-Mode)
 - [Comments](Comments) · [Feeds](Feeds) · [Covers and OG images](Covers-and-OG-Images)
 - [Article editor studio](Article-Editor-Studio)

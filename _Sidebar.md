@@ -32,6 +32,7 @@
 - [Article markdown](Article-Markdown)
 - [Article page](Article-Page)
 - [Listing and search](Article-Listing-and-Search)
+- [Series page](Series-Page)
 - [Mermaid diagrams](Mermaid-Diagrams)
 - [Flow diagrams](Flow-Diagrams)
 - [Reading mode](Reading-Mode)
