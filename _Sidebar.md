@@ -34,6 +34,7 @@
 - [Listing and search](Article-Listing-and-Search)
 - [Mermaid diagrams](Mermaid-Diagrams)
 - [Flow diagrams](Flow-Diagrams)
+- [Reading mode](Reading-Mode)
 - [Comments](Comments)
 - [Feeds](Feeds)
 - [Covers and OG images](Covers-and-OG-Images)

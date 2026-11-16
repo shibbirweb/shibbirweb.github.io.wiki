@@ -81,7 +81,7 @@ flowchart LR
 
 - [Articles overview](Articles-Overview) · [Article markdown](Article-Markdown) · [Article page](Article-Page)
 - [Article listing and search](Article-Listing-and-Search)
-- [Mermaid diagrams](Mermaid-Diagrams) · [Flow diagrams](Flow-Diagrams)
+- [Mermaid diagrams](Mermaid-Diagrams) · [Flow diagrams](Flow-Diagrams) · [Reading mode](Reading-Mode)
 - [Comments](Comments) · [Feeds](Feeds) · [Covers and OG images](Covers-and-OG-Images)
 - [Article editor studio](Article-Editor-Studio)
 
