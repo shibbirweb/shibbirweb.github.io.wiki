@@ -35,6 +35,7 @@
 - [Series page](Series-Page)
 - [Mermaid diagrams](Mermaid-Diagrams)
 - [Flow diagrams](Flow-Diagrams)
+- [Article charts](Article-Charts)
 - [Reading mode](Reading-Mode)
 - [Comments](Comments)
 - [Feeds](Feeds)
